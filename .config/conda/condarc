@@ -2,3 +2,4 @@ channels:
   - conda-forge
   - bioconda
 report_errors: false
+exclude_newer: 7d
