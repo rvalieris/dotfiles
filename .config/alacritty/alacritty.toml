@@ -45,8 +45,5 @@ program = "zsh"
 dynamic_padding = true
 
 [bell]
-duration  = 400
-color     = "#feca88"
-animation = "EaseOut"
-command   = { program = "notify-send", args = ["Terminal bell"] }
+command   = { program = "notify-send", args = ["--transient","Terminal bell"] }
 
