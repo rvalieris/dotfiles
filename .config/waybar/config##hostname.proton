@@ -10,6 +10,7 @@
     "modules-center": ["sway/window"],
     "modules-right": ["pulseaudio", "cpu", "temperature", "battery", "clock", "tray", "idle_inhibitor","custom/menu"],
     "temperature": {
-        "hwmon-path": "/sys/class/thermal/thermal_zone0/temp"
+        "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",
+        "input-filename": "temp1_input"
     }
 }]
